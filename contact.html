@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Ian Israel Omukaga — Get in touch for Agribusiness solutions or Nett Sounds speaker manufacturing.">
+  <title>Contact Ian | Ian Israel Omukaga Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header>
+    <div class="container">
+      <a href="index.html" class="logo">Ian Israel</a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="contact-section">
+      <div class="container">
+        <h2>Get In Touch</h2>
+        <p>Whether you are interested in <strong>Nett Sounds</strong> speaker cabinets, agribusiness collaboration, or IT projects, feel free to drop a message below.</p>
+        
+        <form class="contact-form" action="#" method="POST" novalidate>
+
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name"
+                   placeholder="Your Name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" 
+                   placeholder="example@email.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <select id="subject" name="subject">
+              <option value="">Select a subject</option>
+              <option>Nett Sounds Services (Hiring/Manufacturing)</option>
+              <option>Agribusiness Marketplace Inquiry</option>
+              <option>Agri-Finance Tracker Project</option>
+              <option>IT Collaboration</option>
+              <option>General Enquiry</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="msg">Message</label>
+            <textarea id="msg" name="message" rows="5" placeholder="How can I help you today?" required></textarea>
+          </div>
+
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+
+        <div class="contact-info" style="margin-top: 40px; padding-top: 20px; border-top: 1px solid #ddd;">
+            <p><strong>Location:</strong> JKUAT / Busia, Kenya</p>
+            <p><strong>Business:</strong> Nett Sounds Production</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="year"></span> Ian Israel Omukaga — JKUAT Agribusiness & IT</p>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
